@@ -1,0 +1,462 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+
+.navbar {
+    margin-left: 131px;
+    margin-right: 131px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 46px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.logo>p {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu_items {
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1F1534;
+}
+
+.item {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1F1534;
+}
+
+.main_container {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 176px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main_items>p {
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 19px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+    align-items: center;
+    margin: 26px 0px;
+}
+
+.main_items>h1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 45px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.container {
+    margin-top: 91px;
+    margin-left: 131px;
+    margin-right: 131px;
+}
+
+.container>center>h2 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 35px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.container>center>p {
+    margin-top: 61px;
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.card_first {
+    padding-top: 68px;
+    padding-left: 39px;
+    width: 380px;
+    height: 380px;
+    background-color: #5A98F2;
+    border-radius: 20px;
+    color: white;
+}
+
+.card_first>h3 {
+    margin-top: 40px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.card_first>p {
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.card_container {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 36px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card_second {
+    padding-top: 68px;
+    padding-left: 39px;
+    width: 380px;
+    height: 380px;
+    background-color: #E7E7E7;
+    border-radius: 20px;
+    color: black;
+}
+
+.card_second>h3 {
+    margin-top: 40px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.card_second>p {
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.first>center>p {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 33px;
+    color: #458FF6;
+    width: 200px;
+    height: 57px;
+    border-radius: 55px;
+    border: 2px solid #458FF6;
+    padding: 16px 41px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.second>center>p {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 77px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.third_card {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 75px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card_five>h2 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.card_five>p {
+    margin-top: 63px;
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+.five {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 41px;
+    color: #458FF6;
+    width: 200px;
+    height: 57px;
+    border-radius: 55px;
+    border: 2px solid #458FF6;
+    padding: 16px 41px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.six {
+    margin-left: 131px;
+    margin-right: 131px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: 0%;
+    margin-top: 152px;
+}
+
+.img_container {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 110px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.img_first {
+    width: 380px;
+    height: 504px;
+    background-color: #FFFFFF;
+}
+
+.img_first>h3 {
+    padding-left: 30px;
+    margin-top: 22px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 21px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+}
+
+.more {
+    padding-left: 30px;
+    margin-top: 18px;
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.read {
+    padding-left: 30px;
+    margin-top: 18px;
+    margin-bottom: 42px;
+    color: #4089ED;
+    font-family: Mulish;
+    font-weight: 600;
+    font-size: 17px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.seven>center>p {
+    margin-left: 131px;
+    margin-right: 131px;
+    margin-top: 44px;
+    color: #458FF6;
+    width: 200px;
+    height: 57px;
+    border-radius: 55px;
+    border: 2px solid #458FF6;
+    padding: 16px 41px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+footer {
+    margin-top: 231px;
+    width: 1600px;
+    height: 432px;
+    background: #5A98F2;
+    background: linear-gradient(0deg, rgba(90, 152, 242, 1) 0%, rgba(103, 195, 243, 1) 100%);
+}
+
+.logotip {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.logotip_first {
+    margin-left: 200px;
+    display: flex;
+    gap: 6px;
+}
+
+.logotip_first>img {
+    margin-top: 159px;
+    width: 41px;
+    height: 41px;
+}
+
+.logotip_first>p {
+    margin-top: 165px;
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.logotip_item {
+    margin-top: 17px;
+    margin-left: 200px;
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.logotip_third {
+    display: flex;
+    margin-left: 736px;
+    gap: 170px;
+}
+
+.logotip_second>p>b {
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.logotip_second>p{
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.logotip_fourth>p>b {
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.logotip_fourth>p{
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+.logotip_five>p>b {
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.logotip_five>p{
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
